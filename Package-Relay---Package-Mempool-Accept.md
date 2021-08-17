@@ -1,4 +1,4 @@
-# Package Relay Overview
+# Package Relay + Package Mempool Accept Overview
 
 ## Framework / Background
 
@@ -24,3 +24,4 @@ Of course, we want to achieve this without creating new DoS and pinning attack v
 * [#16401 sdaftuar PoC](https://github.com/bitcoin/bitcoin/pull/16401) + [gist](https://gist.github.com/sdaftuar/8756699bfcad4d3806ba9f3396d4e66a)
 * [#19621 ariard PoC](https://github.com/bitcoin/bitcoin/pull/19621)
 * [package relay meeting hosted by ariard in l2-onchain-support](https://gist.github.com/ariard/32b51ecceccc5c6f647bae86d083c442#file-l2-onchain-support-meeting2-txt-L57-L72)
+* [Package Mempool Accept Description](https://brink.dev/blog/2021/01/21/fellowship-project-package-accept/)
