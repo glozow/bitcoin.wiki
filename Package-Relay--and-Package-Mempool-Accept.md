@@ -34,7 +34,7 @@ In this Wiki:
 
 ### Difference between Package Relay and Package Mempool Accept?
 
-Package Relay has been discussed for years - it refers to the greater goal of being able to relay multiple transactions that don't meet fee requirements individually, achieving the goal described [above](#framework-background). The "relay" part suggests that this is a P2P feature and requires P2P protocol changes.
+Package Relay has been discussed for years - it refers to the greater goal of being able to relay multiple transactions that don't meet fee requirements individually, achieving the goal described [above](#framework--background). The "relay" part suggests that this is a P2P feature and requires P2P protocol changes.
 
 Package Mempool Accept is a subset of Package Relay work focused on the mempool validation and policy code. This involves designing/implementing a correct, DoS-resistant way of evaluating multiple transactions for submission to the mempool. This does not include any "relaying" of transactions; it's only focused on designing mempool policies that enable the acceptance of specific types of packages into the mempool (i.e. the ones that enable use cases and improve L2 security).
 
